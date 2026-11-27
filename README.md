@@ -8,9 +8,6 @@ laporan transaksi.
 
 ![Beranda Grabo](docs/gambar/beranda.jpg)
 
-> Laporan lengkap pembagian tugas beserta gambar bukti hasil kerja:
-> [docs/Laporan-Proyek-Grabo.pdf](docs/Laporan-Proyek-Grabo.pdf)
-
 ---
 
 ## Daftar Isi
@@ -109,7 +106,8 @@ Yang membedakan Grabo dari sekadar daftar menu:
   penjual otomatis tersembunyi.
 
 ### 4. Rincian sajian
-- Galeri foto, nilai ulasan, jumlah terjual, perkiraan waktu siap, spesifikasi.
+- Foto sajian, nilai ulasan, jumlah terjual, perkiraan waktu siap, dan spesifikasi.
+  Deretan foto galeri baru muncul bila sajian punya lebih dari satu foto.
 - Pilihan varian sesuai jenis sajian (tingkat pedas & porsi, tambah saus, atau
   suhu, gula & es), harga ikut berubah, dan kolom catatan untuk stan.
 - Tombol **Tambah ke Keranjang** dan **Beli Sekarang**.
@@ -300,8 +298,7 @@ grabo/
 │   ├── ilustrasi/                                   ilustrasi 2D beranda
 │   └── logo-grabo.png
 ├── docs/
-│   ├── Laporan-Proyek-Grabo.pdf / .docx             laporan kelompok
-│   ├── figma/                                       ekspor desain Figma (PNG)
+│   ├── figma/                                       berkas desain Figma (PNG & JPG)
 │   └── gambar/                                      tangkapan layar README
 ├── routes/web.php                                   rute murid & dasbor penjual
 └── tests/                                           57 pengujian Pest
